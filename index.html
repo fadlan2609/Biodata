@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Amri - Fotografer, Desainer Grafis & Undangan Digital">
+    <meta name="author" content="Amri">
+    <title>Amri | Fotografer & Desainer Undangan Digital</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ========== FITUR 4: DARK MODE TOGGLE ========== -->
+    <div class="dark-mode-toggle" id="darkModeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- ========== FITUR 4: FLOATING WHATSAPP BUTTON ========== -->
+    <a href="https://wa.me/6285262378799" target="_blank" class="floating-wa" id="floatingWA">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat WhatsApp</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">Amri<span class="dot">.</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#portfolio">Portofolio</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">Motivasi & Inspirasi</span>
+                <h1 class="hero-title">
+                    Dari Nol Menjadi<br>
+                    <span class="highlight">Profesional Kreatif</span>
+                </h1>
+                <p class="hero-desc">
+                    Setiap perjalanan dimulai dari langkah kecil. Saya percaya bahwa kerja keras, konsistensi, 
+                    dan keberanian untuk belajar adalah kunci sukses. Biarkan karyaku berbicara.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/6285262378799" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> Hubungi Saya
+                    </a>
+                    <a href="#portfolio" class="btn btn-outline">
+                        <i class="fas fa-image"></i> Lihat Portofolio
+                    </a>
+                    <!-- ========== FITUR 3: TOMBOL DOWNLOAD PDF ========== -->
+                    <button id="downloadPDFBtn" class="btn btn-pdf">
+                        <i class="fas fa-download"></i> Download Portofolio PDF
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <img src="assets/img/foto-profil.jpeg" alt="Foto Amri" onerror="this.src='https://placehold.co/400x500?text=Foto+Profil'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FITUR 2: COUNTER PENCAPAIAN ========== -->
+    <section class="counter-section">
+        <div class="container">
+            <div class="counter-grid">
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <div class="counter-number" id="counterClients">0</div>
+                    <div class="counter-label">Klien Puas</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-paintbrush"></i>
+                    </div>
+                    <div class="counter-number" id="counterDesigns">0</div>
+                    <div class="counter-label">Desain Karya</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="counter-number" id="counterWeddings">0</div>
+                    <div class="counter-label">Wedding</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="counter-number" id="counterEvents">0</div>
+                    <div class="counter-label">Event Dokumentasi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Biodata Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Biodata</span>
+                <h2 class="section-title">Tentang <span class="highlight">Diriku</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Identitas</h3>
+                    <ul class="about-list">
+                        <li><strong>Nama Lengkap:</strong> Amri, S.Kom</li>
+                        <li><strong>Tempat, Tgl Lahir:</strong> Pematangsiantar, 20 Juni 1993</li>
+                        <li><strong>Usia:</strong> 33 tahun</li>
+                        <li><strong>Pendidikan:</strong> Sarjana Komputer</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Keluarga</h3>
+                    <ul class="about-list">
+                        <li><strong>Status:</strong> Menikah</li>
+                        <li><strong>Istri:</strong> 1 orang</li>
+                        <li><strong>Anak:</strong> 2 orang</li>
+                        <li><strong>Motivasi:</strong> Keluarga adalah kekuatan terbesarku</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Alamat</h3>
+                    <ul class="about-list">
+                        <li><strong>Jalan:</strong> Perbatasan dekat Kantor KUA Siantar Martoba</li>
+                        <li><strong>Kota:</strong> Pematangsiantar</li>
+                        <li><strong>Provinsi:</strong> Sumatera Utara</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Quote Motivasi -->
+            <div class="motivation-quote">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>"Jangan pernah menyerah pada mimpi. Setiap foto yang kuambil, setiap desain yang kubuat, adalah bukti bahwa usaha tidak pernah mengkhianati hasil."</p>
+                <span>- Amri, S.Kom</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Layanan Saya</span>
+                <h2 class="section-title">Apa yang <span class="highlight">Saya Tawarkan</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Fotografer Profesional</h3>
+                    <p>Pre-wedding, wedding, event, portrait, produk. Hasil foto berkualitas dengan gaya modern dan natural.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paintbrush"></i>
+                    </div>
+                    <h3>Jasa Desain Grafis</h3>
+                    <p>Logo, banner, poster, kartu nama, branding, dan kebutuhan desain lainnya sesuai identitas bisnis Anda.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h3>Undangan Digital</h3>
+                    <p>Undangan pernikahan, khitanan, ulang tahun, dan acara lainnya. Desain eksklusif & bisa di-share via WA.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FITUR 1: TESTIMONI KLIEN ========== -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimoni</span>
+                <h2 class="section-title">Apa Kata <span class="highlight">Klien Saya</span></h2>
+                <div class="title-line"></div>
+                <p class="section-desc">Kepercayaan dan kepuasan klien adalah kebahagiaan terbesar saya</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimoni 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-img">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Hasil foto pre-wedding sangat memuaskan! Amri profesional dan hasilnya aesthetic banget. Terima kasih sudah mengabadikan momen berharga kami."</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Rina & Andi</h4>
+                            <span>Pre-Wedding Client</span>
+                        </div>
+                    </div>
+                    <!-- Testimoni 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-img">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Desain undangan digital pernikahan kami sangat cantik dan elegan. Banyak tamu yang memuji. Proses revisi cepat dan ramah. Recommended!"</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Sari & Budi</h4>
+                            <span>Undangan Digital</span>
+                        </div>
+                    </div>
+                    <!-- Testimoni 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-img">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Kerja sama dengan Amri sangat menyenangkan. Desain logo untuk bisnis saya tepat sasaran dan sesuai keinginan. Harga bersahabat dengan kualitas premium."</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Pengusaha Kue</h4>
+                            <span>Desain Logo & Branding</span>
+                        </div>
+                    </div>
+                    <!-- Testimoni 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-img">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Dokumentasi wedding kami luar biasa! Setiap momen penting tertangkap sempurna. Amri datang tepat waktu dan sangat membantu."</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Maya & Rizky</h4>
+                            <span>Wedding Photography</span>
+                        </div>
+                    </div>
+                    <!-- Testimoni 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-img">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-content">
+                            <p>"Terima kasih Amri sudah membuatkan banner untuk toko saya. Desainnya menarik perhatian dan banyak customer baru yang datang."</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Pak Udin</h4>
+                            <span>Desain Banner</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" id="prevTestimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" id="nextTestimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Bukti Usaha -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Bukti Usaha</span>
+                <h2 class="section-title">Portofolio & <span class="highlight">Hasil Karya</span></h2>
+                <div class="title-line"></div>
+                <p class="section-desc">Berikut adalah beberapa bukti usaha, hasil karya, dan dokumentasi kerja saya.</p>
+            </div>
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Gallery akan diisi oleh JavaScript -->
+                <div class="loading">Memuat portofolio...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Mari <span class="highlight">Berkolaborasi</span></h2>
+                    <p>Siap membantu mewujudkan ide kreatif Anda. Konsultasi gratis via WhatsApp.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>0852 6237 8799</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="far fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>amri.motret@email.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p>@movephoto_</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/6285262378799" target="_blank" class="btn btn-primary btn-large">
+                        <i class="fab fa-whatsapp"></i> Chat WhatsApp Sekarang
+                    </a>
+                </div>
+                <div class="contact-note">
+                    <div class="note-card">
+                        <i class="fas fa-clock"></i>
+                        <p>Fast respon. Biasanya balas dalam <strong>< 15 menit</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Amri<span class="dot">.</span></h3>
+                    <p>Fotografer & Desainer</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Amri, S.Kom. All rights reserved.</p>
+                    <p>Terus berkarya & menginspirasi</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
